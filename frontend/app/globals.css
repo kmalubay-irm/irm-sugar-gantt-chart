@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Custom Gantt bar styles */
+.task-progress .bar { fill: #3b82f6 !important; }
+.task-new .bar { fill: #f97316 !important; }
+.task-completed .bar { fill: #9ca3af !important; }
+
+/* Other layout tweaks */
+.dashboard-container { padding: 3rem; }
+.dashboard-card { padding: 10px; }
+.dashboard-label { font-weight: 600; margin-right: 10px; text-align: right; }
